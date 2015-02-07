@@ -18,7 +18,7 @@ IBLs Metadata is stored as a `JSON` file, the full spec is not fully defined but
 
 Where:
 * `title`: IBL title.
-* `type`: IBL type, it could be Look-Dev, Model Checker or whatever make sense for the project.
+* `type`: IBL type, it could be Look-Dev, Model Checker or whatever makes sense.
 * `lighting`: Lighting conditionm it could be sunny, cloudy and so on.
 * `location`: Geographical location where the IBL was shot.
 * `tags`: list of words to help classifying the lightrig.
