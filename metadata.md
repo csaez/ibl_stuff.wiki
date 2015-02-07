@@ -24,7 +24,7 @@ Where:
 * `tags`: list of words to help classifying the lightrig.
 * `projects`: list of projects the IBL belongs.
 * `author`: Name(s) of the author(s)
-* `date`: gues what? yep, the date
+* `date`: guess what? yep, the date
 * `comments`: Any note and/or text describing the IBL.
 * `pano`: relative filepath to the panorama thumbnail.
 * `sample`: relative filepath to the sample render thumbnail.
