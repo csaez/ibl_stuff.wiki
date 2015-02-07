@@ -1,6 +1,8 @@
 ## ibl_stuff.api
 
-`ibl_stuff` provides a fully tested api to manage lightrigs (a.k.a. ibls), actually we are exposing the same API used by the builtin graphical user interfce... there are no blackboxes here.
+`ibl_stuff` provides a _fully tested_ API to manage lightrigs (a.k.a. ibls).
+
+We are actually exposing the same API used by the builtin graphical user interface... there are no blackboxes here.
 
 To get access to the API you should simply import it like so:
 
