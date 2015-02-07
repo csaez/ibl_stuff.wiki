@@ -7,7 +7,9 @@ Soon
 * [API][api]
 * [Metadata Specs][md]
 * [3rd party integrations (maya, nuke)][i]
+* [Testing][t]
 
 [api]: https://github.com/csaez/ibl_stuff/wiki/api
 [md]: https://github.com/csaez/ibl_stuff/wiki/metadata
 [i]: https://github.com/csaez/ibl_stuff/wiki/integrations
+[t]: https://github.com/csaez/ibl_stuff/wiki/testing
