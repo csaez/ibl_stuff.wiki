@@ -6,8 +6,8 @@ Soon
 ## Technical Documentation
 * [API][api]
 * [Metadata Specs][md]
-* [3rd party integrations (maya, nuke)][i]
 * [Testing][t]
+* [3rd party integrations (maya, nuke)][i]
 
 [api]: https://github.com/csaez/ibl_stuff/wiki/api
 [md]: https://github.com/csaez/ibl_stuff/wiki/metadata
