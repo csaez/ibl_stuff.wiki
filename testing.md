@@ -47,4 +47,4 @@ Ran 17 tests in 0.138s
 OK
 ```
 
-> Code snippets assume a *nix system, there should be small differences on Windows.
+> Code snippets assume a *nix system, there might be small differences on Windows.
