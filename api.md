@@ -1,4 +1,4 @@
-## ibl_stuff.api
+## Overview
 
 `ibl_stuff` provides a _fully tested_ API to manage lightrigs (a.k.a. ibls).
 
@@ -11,6 +11,7 @@ from ibl_stuff import api
 ```
 
 ---
+## API functions:
 
 ### api.`get_library()`
 
@@ -70,7 +71,7 @@ All calls to the API are cached in order to speed up things, this function simpl
 
 ---
 
-### IBL objects
+## IBL objects
 
 To help managing the metadata there's a `IBL` class, __it's not supossed to be manipuled directly__ but it's good to know of its existence.
 
