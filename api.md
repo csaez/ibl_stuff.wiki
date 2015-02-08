@@ -72,7 +72,7 @@ All calls to the API are cached in order to speed up things, this function simpl
 
 ### IBL objects
 
-To help managing the metadata there's a `IBL` class, it's not supossed to be manipuled directly but it's good to know of its existence.
+To help managing the metadata there's a `IBL` class, __it's not supossed to be manipuled directly__ but it's good to know of its existence.
 
 `IBL` is a subclass of a standard python `dict`, so you can access all fileds of metadata using regular python methods.
 
