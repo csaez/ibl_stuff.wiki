@@ -67,3 +67,48 @@ It saves the changes on `ibl` to its file in order to make them persistent.
 ### api.`clear_cache()`
 
 All calls to the API are cached in order to speed up things, this function simply clear the cache in case of corrupt data or to ensure your calls are going through the filesystem.
+
+---
+
+### IBL objects
+
+To help managing the metadata there's a `IBL` class, it's not supossed to be manipuled directly but it's good to know of its existence.
+
+`IBL` is a subclass of a standard python `dict`, so you can access all fileds of metadata using regular python methods.
+
+#### `IBL.from_data(filepath)`
+
+__Classmethod__ that returns an instance of IBL from a json file.
+
+```python
+ibl = api.IBL.from_data("path/to/json")
+```
+
+#### `.import_data(filepath)`
+
+Fills up the instance using the json data.
+
+```python
+ibl = api.IBL()
+ibl.import_data("path/to/json")
+```
+
+#### `.export_data(filepath)`
+
+Serialize the instance to a JSON file.
+
+```python
+ibl = api.IBL()
+ibl.export_data("path/to/json")
+```
+
+#### `.save()`
+
+A convenience function to quickly save changes on IBL to the file it was created from (through `IBL.from_data("path/to/json")`
+
+```python
+ibl = api.IBL.from_data("path/to/json")
+
+ibl["tags"].append("example")
+ibl.save()
+```
