@@ -58,11 +58,14 @@ Well, it does just that: it removes the ibl titled as in title (`str`).
 > WARNING: this function actually removes the files and assets asociated with the ibl, use with precaution.
 
 
-### api.`save_ibl(ibl)`
+### api.`save_ibl(title)`
 
-It saves the changes on `ibl` to its file in order to make them persistent.
+Saves changes on the ibl titled as in `title` (`str`) in order to make them persistent.
 
-> Unlike other API functions `ibl` should be and instance of `api.IBL` and __not just the ibl title__.
+
+### api.`save(ibl)`
+
+Sames as `.save_ibl` but operates directly on an `IBL` instance.
 
 
 ### api.`clear_cache()`
