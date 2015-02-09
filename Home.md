@@ -10,5 +10,5 @@ Soon
 * [3rd party integrations (i.e. Maya, Nuke)][i]
 
 [api]: https://github.com/csaez/ibl_stuff/wiki/API-Documentation
-[md]: https://github.com/csaez/ibl_stuff/wiki/metadata
+[md]: https://github.com/csaez/ibl_stuff/wiki/Metadata-Specs
 [i]: https://github.com/csaez/ibl_stuff/wiki/integrations
