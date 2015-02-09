@@ -9,6 +9,6 @@ Soon
 * [Metadata Specs][md]
 * [3rd party integrations (i.e. Maya, Nuke)][i]
 
-[api]: https://github.com/csaez/ibl_stuff/wiki/api
+[api]: https://github.com/csaez/ibl_stuff/wiki/API-Documentation
 [md]: https://github.com/csaez/ibl_stuff/wiki/metadata
 [i]: https://github.com/csaez/ibl_stuff/wiki/integrations
