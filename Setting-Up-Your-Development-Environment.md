@@ -1,7 +1,7 @@
 ## Installing ibl_stuff
 1. Fork and clone [the repo][repo].
 2. Create and activate a [virtual environment through `virtualenv`][virtualenv].
-3. Install `ibl_stuff` and its dependencies by typing in your terminal: `python setup.py develop`.
+3. Install `ibl_stuff` by typing in your terminal: `python setup.py develop`.
 4. Start developing.
 
 ## Testing
