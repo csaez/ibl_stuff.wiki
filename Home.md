@@ -4,12 +4,11 @@ Welcome to the ibl_stuff documentation!
 Soon
 
 ## Technical Documentation
-* [API][api]
+* [Setting Up Your Development Environment](https://github.com/csaez/ibl_stuff/wiki/Setting-Up-Your-Development-Environment)
+* [API Documentation][api]
 * [Metadata Specs][md]
-* [Testing][t]
-* [3rd party integrations (maya, nuke)][i]
+* [3rd party integrations (i.e. Maya, Nuke)][i]
 
 [api]: https://github.com/csaez/ibl_stuff/wiki/api
 [md]: https://github.com/csaez/ibl_stuff/wiki/metadata
-[t]: https://github.com/csaez/ibl_stuff/wiki/testing
 [i]: https://github.com/csaez/ibl_stuff/wiki/integrations
