@@ -11,13 +11,36 @@ from ibl_stuff import api
 ```
 
 ---
+## api.`init_host(host=None)`
+
+Initializes the API depending on the host provided (`str`), current possibilities are `base`, `maya` and `nuke`.
+
+If host == `None` (default behaviour), it tries to guess the host in base of the environment.
+
+> This function is called for you everytime `ibl_stuff.api` is imported, so there shouldn't be any need to call it explicitly under normal circunstances (but is possible!).
+
+For more info on how to implement different behaviours based on the host checkout [Extending ibl_stuff](https://github.com/csaez/ibl_stuff/wiki/Extending-ibl_stuff)
+
+```
+>>> from ibl_stuff import api
+>>> api.load_ibl("Sunny Boat")
+LOADING Sunny Boat
+True
+>>> api.init_host("maya")
+>>> api.load_ibl("Sunny Boat")
+I'm Maya!
+True
+>>> api.init_host("nuke")
+>>> api.load_ibl("Sunny Boat")
+I'm Nuke
+True
+```
+
 ## API functions:
 
 ### api.`get_library()`
 
 Returns the directory of the current library (`str`).
-
-> The library is the folder where ibls are stored.
 
 
 ### api.`set_library(library_path)`
