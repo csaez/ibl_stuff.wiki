@@ -37,7 +37,7 @@ HOST_MODULES = {
 
 #### 2. Adding blender's module
 
-We should now create the module for blender, located at `ibl_stuff/libs/blender.py` (or whatever we have set as entry point).
+We should now create the module for blender, located at `ibl_stuff/libs/blender.py` (or whatever we have specified as entry point).
 
 ```bash
 $ touch ibl_stuff/libs/blender.py
@@ -45,9 +45,9 @@ $ touch ibl_stuff/libs/blender.py
 
 #### 3. Using `base` implementation as a starting point.
 
-Ok, so now our new empty module gets called each time we import `ibl_stuff.api` within blender, but it's empty!
+Nice, our new empty module gets called each time we import `ibl_stuff.api` within Blender... problem is: it's empty!
 
-In order to take advantage of the base implementation we should edit the blender's module importing it, like so:
+In order to take advantage of the `base` implementation we should edit the blender's module (ibl_stuff/libs/blender.py) importing it, like so:
 
 ```python
 from ibl_stuff.libs.base import *
@@ -58,7 +58,7 @@ from ibl_stuff.libs.base import *
 
 #### 4. Overriding
 
-Now it's time to override some API functions so the behave differently when called within Blender, let try for example overriding load_ibl.
+Now it's time to override some API functions so they behave differently when called within Blender, let try overriding [load_ibl](https://github.com/csaez/ibl_stuff/wiki/API-Documentation#apiload_ibltitle).
 
 ```python
 from ibl_stuff.libs.base import *
