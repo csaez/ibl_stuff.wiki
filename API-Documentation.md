@@ -21,15 +21,18 @@ If host == `None` (default behaviour), it tries to guess the host in base of the
 
 For more info on how to implement different behaviours based on the host checkout [Extending ibl_stuff](https://github.com/csaez/ibl_stuff/wiki/Extending-ibl_stuff)
 
-```
+```bash
 >>> from ibl_stuff import api
+>>>
 >>> api.load_ibl("Sunny Boat")
 LOADING Sunny Boat
 True
+>>>
 >>> api.init_host("maya")
 >>> api.load_ibl("Sunny Boat")
 I'm Maya!
 True
+>>>
 >>> api.init_host("nuke")
 >>> api.load_ibl("Sunny Boat")
 I'm Nuke
@@ -88,7 +91,17 @@ Saves changes on the ibl titled as in `title` (`str`) in order to make them pers
 
 ### api.`save(ibl)`
 
-Sames as `.save_ibl` but operates directly on an `IBL` instance.
+Sames as `.save_ibl` but operating directly on an `IBL` instance.
+
+
+### api.`load_ibl(title)`
+
+It loads the ibl titled as `title` (`str`).
+
+
+### api.`load(ibl)`
+
+Sames as `.load_ibl` but operating directly on an `IBL` instance.
 
 
 ### api.`clear_cache()`
