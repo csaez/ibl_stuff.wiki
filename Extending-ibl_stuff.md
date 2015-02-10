@@ -2,7 +2,7 @@
 
 ### How does it work?
 
-Everytime you import the api [`init_host()`]() is called.
+Everytime you import the api [`init_host()`](https://github.com/csaez/ibl_stuff/wiki/API-Documentation#apiinit_hosthostnone) is called.
 
 `init_host` tries to find one of the host modules (`maya`, `nuke`). If the module is found, it means that we are running the code within the host and all api calls go to the it's respective module, otherwise it tries the next host.
 
