@@ -7,8 +7,8 @@ Soon
 * [Setting Up Your Development Environment](https://github.com/csaez/ibl_stuff/wiki/Setting-Up-Your-Development-Environment)
 * [API Documentation][api]
 * [Metadata Specs][md]
-* [3rd party integrations (i.e. Maya, Nuke)][i]
+* [Extending `ibl_stuff` (i.e. Maya, Nuke)][i]
 
 [api]: https://github.com/csaez/ibl_stuff/wiki/API-Documentation
 [md]: https://github.com/csaez/ibl_stuff/wiki/Metadata-Specs
-[i]: https://github.com/csaez/ibl_stuff/wiki/integrations
+[i]: https://github.com/csaez/ibl_stuff/wiki/Extending-ibl_stuff
