@@ -11,33 +11,19 @@ from ibl_stuff import api
 ```
 
 ---
-## api.`init_host(host=None)`
+## API Initializer:
 
-Initializes the API depending on the host provided (`str`), current possibilities are `base`, `maya` and `nuke`.
+### api.`init_host(host=None)`
 
-If host == `None` (default behaviour), it tries to guess the host in base of the environment.
+Initializes the API depending on `host` (`str`), current possibilities are `base`, `maya` and `nuke`.
 
-> This function is called for you everytime `ibl_stuff.api` is imported, so there shouldn't be any need to call it explicitly under normal circunstances (but is possible!).
+If `host` == `None` (default behaviour), it tries to guess the host based on the environment.
 
-For more info on how to implement different behaviours based on the host checkout [Extending ibl_stuff](https://github.com/csaez/ibl_stuff/wiki/Extending-ibl_stuff)
+For more on how this internally work and ways to implement different behaviours based on the host, please check [Extending `ibl_stuff`](https://github.com/csaez/ibl_stuff/wiki/Extending-ibl_stuff).
 
-```bash
->>> from ibl_stuff import api
->>>
->>> api.load_ibl("Sunny Boat")
-LOADING Sunny Boat
-True
->>>
->>> api.init_host("maya")
->>> api.load_ibl("Sunny Boat")
-I'm Maya!
-True
->>>
->>> api.init_host("nuke")
->>> api.load_ibl("Sunny Boat")
-I'm Nuke
-True
-```
+> This function is called for you everytime `ibl_stuff.api` is imported, so there shouldn't be any need to call it explicitly under normal circunstances.
+
+---
 
 ## API functions:
 
