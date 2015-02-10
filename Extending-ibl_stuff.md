@@ -22,7 +22,7 @@ Where to start?
 
 #### 1. Adding an entry point.
 
-To add an entry point we should add blender to the `HOST_MODULES` dictionary located in `ibl_stuff/api.py`, like so:
+To add an entry point we should add blender to the `HOST_MODULES` dictionary located in [`ibl_stuff/api.py`](https://github.com/csaez/ibl_stuff/blob/master/ibl_stuff/api.py), like so:
 
 ```python
 HOST_MODULES = {
@@ -33,11 +33,11 @@ HOST_MODULES = {
 }
 ```
 
-> `bpy` is the name of blender's python module (**b**lender **py**thon I guess).
+> `bpy` is the name of blender python module (from **b**lender **py**thon, I guess).
 
 #### 2. Adding blender's module
 
-Now we should create the module for blender located at `ibl_stuff/libs/blender.py` (or whatever we have specified as an entry point).
+We should now create the module for blender, located at `ibl_stuff/libs/blender.py` (or whatever we have set as entry point).
 
 ```bash
 $ touch ibl_stuff/libs/blender.py
