@@ -1,6 +1,6 @@
 `ibl_stuff` API gets initialized differently depending on the environment, this way we are able to keep compatibility across different host softwares.
 
-### How does it work?
+## How does it work?
 
 Everytime you import the api [`init_host()`](https://github.com/csaez/ibl_stuff/wiki/API-Documentation#apiinit_hosthostnone) is called.
 
@@ -8,19 +8,19 @@ Everytime you import the api [`init_host()`](https://github.com/csaez/ibl_stuff/
 
 If there's no host, it fallback to standalone mode (called `base`).
 
-### Where is this implemented?
+## Where is it implemented?
 
-It's implemented in the `ibl_stuff.api` module.
+It's implemented in [`ibl_stuff/api.py`](https://github.com/csaez/ibl_stuff/blob/master/ibl_stuff/api.py).
 
-The current host availables and pointers to its modules are stored in a dictionary called `HOST_MODULES` defined in the header of the `ibl_stuff/api.py` (take a look at the code, don't be shy!).
+The current host availables and pointers to its modules are stored in a dictionary called `HOST_MODULES` defined in the header of the file.
 
-## How to implement a new host?
+## How to add support for a new host?
 
-Lets say we want to add support to Blender as a case study...
+Lets say we want to add support to [Blender](http://www.blender.org) as a case study...
 
 Where to start?
 
-### 1. Adding an entry point.
+#### 1. Adding an entry point.
 
 To add an entry point we should add blender to the `HOST_MODULES` dictionary located in `ibl_stuff/api.py`, like so:
 
@@ -31,9 +31,11 @@ HOST_MODULES = {
     "base": "ibl_stuff.libs.base",
     "bpy": "ibl_stuff.libs.blender",  # blender's entry point!
 }
-``` 
+```
 
-### 2. Adding blender's module
+> `bpy` is the name of blender's python module (**b**lender **py**thon I guess).
+
+#### 2. Adding blender's module
 
 Now we should create the module for blender located at `ibl_stuff/libs/blender.py` (or whatever we have specified as an entry point).
 
@@ -41,7 +43,7 @@ Now we should create the module for blender located at `ibl_stuff/libs/blender.p
 $ touch ibl_stuff/libs/blender.py
 ```
 
-### 3. Using `base` implementation as a starting point.
+#### 3. Using `base` implementation as a starting point.
 
 Ok, so now our new empty module gets called each time we import `ibl_stuff.api` within blender, but it's empty!
 
@@ -50,13 +52,13 @@ In order to take advantage of the base implementation we should edit the blender
 ```python
 from ibl_stuff.libs.base import *
 
-# add your implementation here...
 
+# add your implementation here...
 ```
 
-### 4. Override whatever you need.
+#### 4. Overriding
 
-Now it's time to override api functions so the behave differently when called within blender, let try for example overriding load_ibl.
+Now it's time to override some API functions so the behave differently when called within Blender, let try for example overriding load_ibl.
 
 ```python
 from ibl_stuff.libs.base import *
@@ -67,16 +69,32 @@ def load_ibl(title):
 
 ```
 
-### 5. Let's try it out!
+#### 5. What about extend instead of override?
+
+Sometimes is preferable add to the current behaviour instead of fully replace it. You can workaround this issue by storing a reference to base functions before override them, like so:
 
 ```python
->>> from ibl_stuff import api
->>> api.load_ibl("Sunny Boat")
-LOADING Sunny Boat
-True
->>> api.init_host("bpy")
->>> api.load_ibl("Sunny Boat")
-Hello from Blender!
+from ibl_stuff.libs.base import *
+
+
+__super__load_ibl = load_ibl
+def load_ibl(title):
+    result = __super__load_ibl(title)
+    print "Hello from Blender!"
+    return result
 ```
 
-Done!
+
+#### 6. Let's try it out!
+
+```bash
+>>> from ibl_stuff import api
+>>>
+>>> api.load_ibl("foo")
+False
+>>>
+>>> api.init_host("bpy")
+>>> api.load_ibl("foo")
+Hello from Blender!
+False
+```
