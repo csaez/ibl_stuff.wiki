@@ -58,7 +58,7 @@ from ibl_stuff.libs.base import *
 
 #### 4. Overriding
 
-Now it's time to override some API functions so they behave differently when called within Blender, let try overriding [load_ibl](https://github.com/csaez/ibl_stuff/wiki/API-Documentation#apiload_ibltitle).
+Now it's time to override some API functions so they behave differently when called within Blender, let's try overriding [load_ibl](https://github.com/csaez/ibl_stuff/wiki/API-Documentation#apiload_ibltitle).
 
 ```python
 from ibl_stuff.libs.base import *
@@ -69,9 +69,9 @@ def load_ibl(title):
 
 ```
 
-#### 5. What about extend instead of override?
+#### 5. Extending instead of overriding!?
 
-Sometimes is preferable add to the current behaviour instead of fully replace it. You can workaround this issue by storing a reference to base functions before override them, like so:
+Sometimes is preferable add to the current behaviour instead of replace it. You can workaround this limitation by storing a reference to the `base` implementation before override it, like so:
 
 ```python
 from ibl_stuff.libs.base import *
@@ -98,3 +98,5 @@ False
 Hello from Blender!
 False
 ```
+
+> This example is intended to be executed from a standalone python console, if you try to run this within Blender it should be initialized as `bpy` automagically since the begginig.
