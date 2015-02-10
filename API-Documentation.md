@@ -17,11 +17,11 @@ from ibl_stuff import api
 
 Initializes the API depending on `host` (`str`), current possibilities are `base`, `maya` and `nuke`.
 
-If `host` == `None` (default behaviour), it tries to guess the host based on the environment.
+If a non implemented `host` (or `None`) is passed, it tries to guess the host based on the environment (default behaviour).
 
-For more on how this internally work and ways to implement different behaviours based on the host, please check [Extending `ibl_stuff`](https://github.com/csaez/ibl_stuff/wiki/Extending-ibl_stuff).
+For more on how this internally work and ways to implement different behaviours, please check [Extending `ibl_stuff`](https://github.com/csaez/ibl_stuff/wiki/Extending-ibl_stuff).
 
-> This function is called for you everytime `ibl_stuff.api` is imported, so there shouldn't be any need to call it explicitly under normal circunstances.
+> This function is called automaticaly when `ibl_stuff.api` is imported, shouldn't be necessary to call it under normal circunstances.
 
 ---
 
